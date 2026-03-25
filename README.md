@@ -62,7 +62,7 @@
 
 ## 📫 Connect With Me
 
-* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
+* 📧 Email: [sameerhaseena9827@gmail.com](mailto: sameerhaseena9827@gmail.com)
 * 🌐 Portfolio: Coming Soon
 
 ---
