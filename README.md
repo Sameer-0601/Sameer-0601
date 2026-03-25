@@ -62,7 +62,7 @@
 
 ## 📫 Connect With Me
 
-* 📧 Email: [sameerhaseena9827@gmail.com](mailto: sameerhaseena9827@gmail.com)
+* 📧 Email: sameerhaseena9827@gmail.com
 * 🌐 Portfolio: Coming Soon
 
 ---
