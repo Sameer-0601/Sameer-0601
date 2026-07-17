@@ -40,15 +40,7 @@
 
 🔹 Smart Daily Planner (Mood-based AI planner)
 🔹 eCommerce Website (Advanced UI + Cart System)
-🔹 Gamified STEM Learning Platform (SIH Project)
-
----
-
-## 📊 GitHub Stats
-
-![Sameer's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sameer-0601\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sameer-0601\&layout=compact\&theme=tokyonight)
+🔹 Gamified STEM Learning Platform (SIH Projec
 
 ---
 
